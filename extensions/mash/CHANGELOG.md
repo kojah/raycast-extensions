@@ -1,9 +1,10 @@
 # Mash Changelog
 
-## [README and Icon] - {PR_MERGE_DATE}
+## [README, Icon and Screenshots] - {PR_MERGE_DATE}
 
 - Rewrote the README around setup, with screenshots of Search Mash, the glance and Search Memory.
 - The icon fills its canvas, so it shows at full size in the Store and in Raycast.
+- The Store screenshots are in dark mode.
 
 ## [Initial Version] - 2026-11-30
 
